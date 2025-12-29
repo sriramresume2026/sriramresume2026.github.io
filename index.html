@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sriram | Java Developer Resume</title>
+  <style>
+    :root{
+      --text:#111827;
+      --muted:#6b7280;
+      --line:#e5e7eb;
+      --bg:#ffffff;
+      --chip:#f3f4f6;
+      --accent:#1f6feb;
+    }
+    *{ box-sizing:border-box; }
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color:var(--text);
+      background:#f8fafc;
+      line-height:1.45;
+    }
+    .page{
+      max-width: 980px;
+      margin: 28px auto;
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    header{
+      padding: 26px 28px 18px;
+      border-bottom:1px solid var(--line);
+      background: linear-gradient(180deg, #ffffff 0%, #fbfdff 100%);
+    }
+    .top{
+      display:flex;
+      gap:18px;
+      justify-content:space-between;
+      align-items:flex-start;
+      flex-wrap:wrap;
+    }
+    h1{
+      font-size: 30px;
+      margin:0 0 4px;
+      letter-spacing: -0.02em;
+    }
+    .headline{
+      margin:0;
+      color:var(--muted);
+      font-size: 14px;
+    }
+    .contact{
+      display:flex;
+      flex-direction:column;
+      gap:6px;
+      font-size: 13px;
+      color:var(--muted);
+      text-align:right;
+      min-width: 260px;
+    }
+    .contact a{
+      color:var(--accent);
+      text-decoration:none;
+    }
+    .contact a:hover{ text-decoration:underline; }
+    .summary{
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top:1px dashed var(--line);
+      color:#111827;
+      font-size: 14px;
+    }
+
+    main{
+      display:grid;
+      grid-template-columns: 1.65fr 1fr;
+      gap: 0;
+    }
+    .col{
+      padding: 20px 28px 26px;
+    }
+    .left{ border-right:1px solid var(--line); }
+    section{ margin-bottom: 18px; }
+    h2{
+      font-size: 14px;
+      margin: 0 0 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color:#0f172a;
+    }
+    .item{
+      margin-bottom: 14px;
+      padding-bottom: 14px;
+      border-bottom:1px solid var(--line);
+    }
+    .item:last-child{
+      border-bottom:none;
+      padding-bottom:0;
+    }
+    .role{
+      display:flex;
+      justify-content:space-between;
+      gap:10px;
+      flex-wrap:wrap;
+      margin:0 0 4px;
+    }
+    .role b{ font-size: 14px; }
+    .meta{
+      color:var(--muted);
+      font-size: 12.5px;
+    }
+    ul{
+      margin: 8px 0 0 18px;
+      padding:0;
+    }
+    li{ margin: 6px 0; }
+    .chips{
+      display:flex;
+      flex-wrap:wrap;
+      gap:8px;
+    }
+    .chip{
+      background:var(--chip);
+      border:1px solid var(--line);
+      border-radius: 999px;
+      padding: 6px 10px;
+      font-size: 12.5px;
+      color:#111827;
+    }
+    .small{ color:var(--muted); font-size: 12.5px; }
+    .twocol{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .badge{
+      display:inline-block;
+      padding: 4px 8px;
+      border-radius: 8px;
+      background:#eef6ff;
+      border:1px solid #dbeafe;
+      color:#1d4ed8;
+      font-size: 12px;
+      margin-left:8px;
+      vertical-align: middle;
+    }
+    footer{
+      padding: 14px 28px 20px;
+      border-top:1px solid var(--line);
+      color:var(--muted);
+      font-size: 12px;
+      display:flex;
+      justify-content:space-between;
+      gap:12px;
+      flex-wrap:wrap;
+    }
+
+    @media print{
+      body{ background:#fff; }
+      .page{ margin:0; border:none; border-radius:0; }
+      .left{ border-right:1px solid #ddd; }
+      a{ color:#000; text-decoration:none; }
+    }
+    @media (max-width: 860px){
+      main{ grid-template-columns: 1fr; }
+      .left{ border-right:none; border-bottom:1px solid var(--line); }
+      .contact{ text-align:left; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="top">
+        <div>
+          <h1>Sriram</h1>
+          <p class="headline">Java Developer <span class="badge">5 years</span></p>
+        </div>
+        <div class="contact">
+          <div>Email: <a href="mailto:nsriram211993@gmail.com">nsriram211993@gmail.com</a></div>
+          <!-- Optional: add phone, location, LinkedIn, GitHub -->
+          <div>Location: <span class="small">USA</span></div>
+          <div>LinkedIn: <span class="small">linkedin.com/in/your-link</span></div>
+          <div>GitHub: <span class="small">github.com/your-handle</span></div>
+        </div>
+      </div>
+
+      <div class="summary">
+        Java Developer with 5 years of experience building backend services and APIs using Java and Spring Boot.
+        Comfortable with REST APIs, SQL databases, microservices basics, and CI/CD workflows.
+        Focused on writing clean code, improving performance, and delivering reliable production features.
+      </div>
+    </header>
+
+    <main>
+      <!-- LEFT COLUMN -->
+      <div class="col left">
+        <section>
+          <h2>Experience</h2>
+
+          <div class="item">
+            <p class="role">
+              <b>Java Developer</b>
+              <span class="meta">Company Name • City, State • 2023 – Present</span>
+            </p>
+            <ul>
+              <li>Built and maintained Spring Boot REST APIs supporting core business workflows and integrations.</li>
+              <li>Implemented authentication/authorization using Spring Security (JWT/OAuth2 as applicable).</li>
+              <li>Designed database queries and optimized endpoints to reduce latency and improve reliability.</li>
+              <li>Worked with logs/monitoring, fixed production issues, and improved error handling.</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <p class="role">
+              <b>Software Engineer (Java)</b>
+              <span class="meta">Company Name • City, State • 2020 – 2023</span>
+            </p>
+            <ul>
+              <li>Developed modules using Java and Spring (MVC/Boot) and integrated with SQL-based data stores.</li>
+              <li>Wrote unit/integration tests (JUnit/Mockito) and improved code quality through reviews.</li>
+              <li>Collaborated with frontend/QA/DevOps teams to deliver features end-to-end.</li>
+              <li>Supported CI/CD pipelines and deployments (Git, Jenkins/GitHub Actions, Docker as applicable).</li>
+            </ul>
+          </div>
+        </section>
+
+        <section>
+          <h2>Projects</h2>
+
+          <div class="item">
+            <p class="role">
+              <b>Transaction Processing API</b>
+              <span class="meta">Java • Spring Boot • REST • SQL</span>
+            </p>
+            <ul>
+              <li>Designed REST endpoints for CRUD operations and validations with clean layered architecture.</li>
+              <li>Added pagination, filtering, and structured error responses for better client integration.</li>
+              <li>Improved performance with query tuning and proper indexing strategy (where applicable).</li>
+            </ul>
+          </div>
+
+          <div class="item">
+            <p class="role">
+              <b>Kafka Event Consumer (Optional)</b>
+              <span class="meta">Kafka • Spring • Observability</span>
+            </p>
+            <ul>
+              <li>Implemented consumer logic with retries and dead-letter handling for failure scenarios.</li>
+              <li>Added metrics/logging to track throughput and lag and support production debugging.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section>
+          <h2>Education</h2>
+          <div class="item">
+            <p class="role">
+              <b>Degree, Major</b>
+              <span class="meta">University Name • Year</span>
+            </p>
+            <div class="small">Optional: relevant coursework, honors, GPA (if strong)</div>
+          </div>
+        </section>
+      </div>
+
+      <!-- RIGHT COLUMN -->
+      <div class="col right">
+        <section>
+          <h2>Skills</h2>
+          <div class="chips">
+            <span class="chip">Java</span>
+            <span class="chip">Spring Boot</span>
+            <span class="chip">Spring MVC</span>
+            <span class="chip">Spring Security</span>
+            <span class="chip">REST APIs</span>
+            <span class="chip">Hibernate / JPA</span>
+            <span class="chip">Microservices</span>
+            <span class="chip">SQL (MySQL/PostgreSQL)</span>
+            <span class="chip">Git</span>
+            <span class="chip">Docker</span>
+            <span class="chip">JUnit / Mockito</span>
+            <span class="chip">Linux Basics</span>
+          </div>
+          <p class="small" style="margin-top:10px;">
+            Add/remove skills based on what you actually used in your projects.
+          </p>
+        </section>
+
+        <section>
+          <h2>Tools</h2>
+          <div class="twocol">
+            <div>
+              <div class="chip">IntelliJ / Eclipse</div>
+              <div style="height:8px"></div>
+              <div class="chip">Postman</div>
+              <div style="height:8px"></div>
+              <div class="chip">Maven / Gradle</div>
+            </div>
+            <div>
+              <div class="chip">Jenkins / CI</div>
+              <div style="height:8px"></div>
+              <div class="chip">Swagger / OpenAPI</div>
+              <div style="height:8px"></div>
+              <div class="chip">Splunk / Logs</div>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Certifications</h2>
+          <div class="item">
+            <div class="small">Add your certifications here (AWS, Azure, Java, etc.).</div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Highlights</h2>
+          <ul>
+            <li>Strong API design and debugging skills</li>
+            <li>Comfortable owning features from dev to production</li>
+            <li>Clear communication with product and cross-functional teams</li>
+          </ul>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <div>Resume: Sriram • Java Developer</div>
+      <div class="small">Tip: press Ctrl+P and choose “Save as PDF” to export.</div>
+    </footer>
+  </div>
+</body>
+</html>
